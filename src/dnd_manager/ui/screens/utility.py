@@ -80,10 +80,10 @@ class DiceRollerScreen(Screen):
         history = self.query_one("#roll-history", VerticalScroll)
 
         # Format result
-        if result.is_natural_20:
+        if result.natural_20:
             result_class = "crit-success"
             prefix = "🎯 "
-        elif result.is_natural_1:
+        elif result.natural_1:
             result_class = "crit-fail"
             prefix = "💀 "
         else:
