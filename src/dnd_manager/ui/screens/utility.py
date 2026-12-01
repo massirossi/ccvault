@@ -107,7 +107,7 @@ class DiceRollerScreen(Screen):
             notation = self.query_one("#dice-input", Input).value.strip()
             if notation:
                 self._do_roll(notation)
-        elif btn_id and btn_id.startswith("btn-d"):
+        elif btn_id and btn_id.startswith("btn-d") and btn_id is not "btn-dis":
             die = btn_id.replace("btn-", "1")
             self._do_roll(die)
         elif btn_id == "btn-adv":
